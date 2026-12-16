@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
 import {
-    LayoutDashboard, Users, Map as MapIcon, Wallet, QrCode, Home, ChevronRight, ChevronLeft, LogOut
+    LayoutDashboard, Users, Map as MapIcon, Wallet, QrCode, Home, ChevronRight, ChevronLeft, LogOut, ShieldCheck
 } from 'lucide-react';
 
 import styles from './AdminSidebar.module.css';
@@ -12,6 +12,7 @@ const MENU = [
     { to: '/admin/quadraslotes', label: 'Quadras e Lotes', icon: MapIcon },
     { to: '/admin/qrcodes', label: 'QR Codes', icon: QrCode },
     { to: '/admin/financeiro', label: 'Financeiro', icon: Wallet },
+    { to: '/admin/contas', label: 'Contas de acesso', icon: ShieldCheck },
 ];
 
 export default function AdminSidebar({ onLogout }) {

@@ -204,3 +204,30 @@ export async function deleteLote(id, token) {
     authToken: token,
   });
 }
+
+export async function fetchAdmins(token) {
+  return request('/api/admins', { authToken: token });
+}
+
+export async function createAdmin(payload, token) {
+  return request('/api/admins', {
+    method: 'POST',
+    body: payload,
+    authToken: token,
+  });
+}
+
+export async function updateAdmin(id, payload, token) {
+  return request(`/api/admins/${id}`, {
+    method: 'PATCH',
+    body: payload,
+    authToken: token,
+  });
+}
+
+export async function deleteAdmin(id, token) {
+  return request(`/api/admins/${id}`, {
+    method: 'DELETE',
+    authToken: token,
+  });
+}
